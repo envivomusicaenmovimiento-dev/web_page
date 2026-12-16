@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enlaces | EnVivo Música en Movimiento</title>
+  <style>
+    :root {
+      --bg-primary: #0f0d12;
+      --bg-card: #19151f;
+      --bg-card-hover: #241d2e;
+      --accent-crimson: #a90303;
+      --accent-crimson-bright: #c91414;
+      --accent-purple: #8b5cf6;
+      --text-main: #f5f3f7;
+      --text-muted: #b5aec0;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(169, 3, 3, 0.28), transparent 55%),
+        radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.14), transparent 45%),
+        var(--bg-primary);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      padding: 40px 18px 56px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .profile {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+        width: 500px;       /* Ajusta el ancho según el detalle de la animación */
+        height: auto;       /* Respeta la proporción original sin recortar bordes */
+        display: block;
+        object-fit: contain;
+        pointer-events: none; /* Evita que al tocarlo en móvil aparezcan controles o pausa */
+        margin-bottom: -150px;
+        margin-top: -150px;
+    }
+    
+
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      font-size: 0.92rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+      max-width: 360px;
+    }
+
+    .links-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 18px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.98rem;
+      font-weight: 500;
+      transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .link-btn:hover {
+      background-color: var(--bg-card-hover);
+      border-color: rgba(139, 92, 246, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .link-btn--primary {
+      background: linear-gradient(135deg, var(--accent-crimson), #7d0202);
+      border-color: rgba(255, 255, 255, 0.14);
+      font-weight: 600;
+    }
+
+    .link-btn--primary:hover {
+      background: linear-gradient(135deg, var(--accent-crimson-bright), var(--accent-crimson));
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .arrow {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .btn-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    .btn-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+    margin-right: 45px;
+    }
+
+    .link-btn:hover .btn-icon {
+    transform: scale(1.08);
+    }
+
+    .link-btn--primary .arrow {
+      color: var(--text-main);
+    }
+
+    footer {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="profile">
+        <video
+            class="avatar"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="imagenes/envivo_logo_transparente.png"
+            aria-label="Logo animado de EnVivo Música en Movimiento"
+        >
+            <source src="animaciones/loading_logo.mp4" type='video/mp4; codecs="hvc1"' />
+            <source src="animaciones/loading_logo.webm" type="video/webm" />
+        </video>
+
+    <h1>EnVivo Música en Movimiento</h1>
+    <p class="subtitle">Educación musical personalizada, virtual y a domicilio en Bogotá y alrededores.</p>
+    </header>
+
+    <nav class="links-list" aria-label="Enlaces principales">
+        <a
+            class="link-btn link-btn--primary"
+            href="https://wa.me/573204966398?text=Hola%21%20Me%20gustar%C3%ADa%20tener%20informaci%C3%B3n%20sobre%20clases%20de%20m%C3%BAsica.%0AMi%20instrumento%20es%3A%0AMi%20edad%20es%3A%0A%0AGracias%21."
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <span class="btn-content">
+            <img class="btn-icon" src="imagenes/logo_whatsapp.webp" alt="WhatsApp" />
+            <span>Inscripciones y contacto</span>
+            </span>
+            
+        </a>
+        
+        <a
+            class="link-btn"
+            href="https://envivomm.org"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <span class="btn-content">
+            <img class="btn-icon" src="imagenes/envivo_logo_transparente.webp" alt="web_page" />
+            <span>Sitio Web</span>
+            </span>
+            
+        </a>
+        
+        <a
+            class="link-btn"
+            href="https://www.youtube.com/@EnVivoMM"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <span class="btn-content">
+            <img class="btn-icon" src="imagenes/logo_youtube.webp" alt="youtube" />
+            <span>Youtube</span>
+            </span>
+            
+        </a>
+        <a
+            class="link-btn"
+            href="https://instagram.com/envivomm"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <span class="btn-content">
+            <img class="btn-icon" src="imagenes/logo_instagram.webp" alt="Instagram" />
+            <span>Instagram</span>
+            </span>
+            
+        </a>
+        
+    </nav>
+
+    <footer>
+      envivomm.org
+    </footer>
+  </main>
+</body>
+</html>
